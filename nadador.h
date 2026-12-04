@@ -86,9 +86,9 @@ public:
     std::string get_estilo() const override { return estilo; }
 
     void imprime_atributos() const override {
-        std::cout << "ID: " << id << " | " << nombre << " | " << estilo << " " << distancia << "m"
-                  << " | Tiempo: " << std::fixed << std::setprecision(2) << tiempo << "s"
-                  << " | Deslizamiento: " << deslizamientoSeg << "s\n";
+        std::cout << "ID: " << id << " " << nombre << " " << estilo << " " << distancia << "m"
+                  << " Tiempo: " << std::fixed << std::setprecision(2) << tiempo << "s"
+                  << " Deslizamiento: " << deslizamientoSeg << "s\n";
     }
 };
 
@@ -104,7 +104,7 @@ public:
     std::string get_estilo() const override { return estilo; }
 
     void imprime_atributos() const override {
-        std::cout << "ID: " << id << " | " << nombre << " | " << estilo << " " << distancia << "m"
+        std::cout << "ID: " << id << " " << nombre << " " << estilo << " " << distancia << "m"
                   << " Tiempo: " << std::fixed << std::setprecision(2) << tiempo << "s"
                   << " Resp cada: " << respiracionesCadaCiclos << " ciclos\n";
     }
