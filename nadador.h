@@ -50,9 +50,9 @@ public:
     std::string get_estilo() const override { return estilo; }
 
     void imprime_atributos() const override {
-        std::cout << "ID: " << id << " | " << nombre << " | " << estilo << " " << distancia << "m"
-                  << " | Tiempo: " << std::fixed << std::setprecision(2) << tiempo << "s"
-                  << " | Ritmo: " << brazadasPorMin << " bpm\n";
+        std::cout << "ID: " << id << " " << nombre << " " << estilo << " " << distancia << "m"
+                  << " Tiempo: " << std::fixed << std::setprecision(2) << tiempo << "s"
+                  << " Ritmo: " << brazadasPorMin << " bpm\n";
     }
 };
 
@@ -68,9 +68,9 @@ public:
     std::string get_estilo() const override { return estilo; }
 
     void imprime_atributos() const override {
-        std::cout << "ID: " << id << " | " << nombre << " | " << estilo << " " << distancia << "m"
-                  << " | Tiempo: " << std::fixed << std::setprecision(2) << tiempo << "s"
-                  << " | Subacuaticas: " << patadasSubacuaticas << "\n";
+        std::cout << "ID: " << id << " " << nombre << " " << estilo << " " << distancia << "m"
+                  << " Tiempo: " << std::fixed << std::setprecision(2) << tiempo << "s"
+                  << " Subacuaticas: " << patadasSubacuaticas << "\n";
     }
 };
 
@@ -105,8 +105,8 @@ public:
 
     void imprime_atributos() const override {
         std::cout << "ID: " << id << " | " << nombre << " | " << estilo << " " << distancia << "m"
-                  << " | Tiempo: " << std::fixed << std::setprecision(2) << tiempo << "s"
-                  << " | Resp cada: " << respiracionesCadaCiclos << " ciclos\n";
+                  << " Tiempo: " << std::fixed << std::setprecision(2) << tiempo << "s"
+                  << " Resp cada: " << respiracionesCadaCiclos << " ciclos\n";
     }
 };
 
