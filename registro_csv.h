@@ -78,6 +78,8 @@ std::vector<RegistroCSV> readFromCSV(const std::string& csv) {
     std::string line;
 
     if (file.is_open()) {
+        std::getline(file, line); // Ignora la primera linea (encabezados del CSV) para no tenner advertencia 
+
         while (std::getline(file, line)) {
             if (!line.empty()) {
                 try {
