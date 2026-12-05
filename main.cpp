@@ -120,9 +120,9 @@ int main() {
 
         switch (opcion) {
             case 1: {
-                std::cout << "\n--- MARCAS EN EQUIPO (POLIMORFISMO) ---\n";
+                std::cout << "\n-MARCAS EN EQUIPO (POLIMORFISMO)-\n";
                 equipoNatacion.imprime();
-                std::cout << "\n--- LISTA LIGADA DEL ARCHIVO CSV ---\n";
+                std::cout << "\n-LISTA LIGADA DEL ARCHIVO CSV-\n";
                 std::cout << listaArchivo.toString();
                 break;
             }
