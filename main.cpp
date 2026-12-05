@@ -120,9 +120,9 @@ int main() {
 
         switch (opcion) {
             case 1: {
-                std::cout << "\n-MARCAS EN EQUIPO (POLIMORFISMO)-\n";
+                std::cout << "\nMARCAS EN EQUIPO (POLIMORFISMO)\n";
                 equipoNatacion.imprime();
-                std::cout << "\n-LISTA LIGADA DEL ARCHIVO CSV-\n";
+                std::cout << "\nLISTA LIGADA DEL ARCHIVO CSV\n";
                 std::cout << listaArchivo.toString();
                 break;
             }
@@ -177,7 +177,7 @@ int main() {
                 if (criterio == 1) {
                     // Merge Sort: O(n log n)
                     std::vector<double> tiemposOrd = ordenadorTiempos.ordenaMerge(equipoNatacion.tiempos);
-                    std::cout << "\n--- RANKING DE TIEMPOS ---\n";
+                    std::cout << "\nRANKING DE TIEMPOS\n";
                     for (size_t i = 0; i < tiemposOrd.size(); i++) {
                         if (i > 0 && tiemposOrd[i] == tiemposOrd[i - 1]) continue;
                         for (int j = 0; j < equipoNatacion.cont; j++) {
@@ -189,7 +189,7 @@ int main() {
                 } else {
                     // Merge Sort: O(n log n)
                     std::vector<int> distOrd = ordenadorDistancias.ordenaMerge(equipoNatacion.distancias);
-                    std::cout << "\n--- AGRUPADO POR DISTANCIA ---\n";
+                    std::cout << "\n AGRUPADO POR DISTANCIA \n";
                     for (size_t i = 0; i < distOrd.size(); i++) {
                         if (i > 0 && distOrd[i] == distOrd[i - 1]) continue;
                         for (int j = 0; j < equipoNatacion.cont; j++) {
