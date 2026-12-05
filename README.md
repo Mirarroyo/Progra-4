@@ -46,7 +46,7 @@ Administra apuntadores a la clase base abstracta `Nadador` (`Libre`, `Dorso`, `P
 
 * **Complejidad temporal total:** Considerando la carga inicial desde `tiempos_natacion.csv`, la verificación de IDs únicos, el ordenamiento mediante **Merge Sort** ($O(n \log n)$) y el emparejamiento de impresión en consola, la complejidad temporal dominante del programa es de **$O(n \log n)$** para el proceso de ordenamiento y **$O(n^2)$** en el peor caso de despliegue emparejado.
 * **Complejidad espacial total:** El programa almacena $n$ registros en memoria dinámica dentro de los nodos de `List<RegistroCSV>`, el arreglo de apuntadores polimórficos `Equipo`, la pila `StackVector` y los subarreglos auxiliares de `Merge Sort`. Por lo tanto, la complejidad espacial total es de **$O(n)$**.
-
+   **Complejidad total: **$O(n^2)$** 
 ---
 
 ## SICT0301: Evalúa los Componentes
